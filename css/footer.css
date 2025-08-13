@@ -134,9 +134,9 @@ footer {
     
 }
 .email-input-wrapper {
-    position: relative; /* برای موقعیت‌دهی آیکون نسبت به این کانتینر */
-    display: inline-block; /* یا block بسته به نیاز شما */
-    width: 100%; /* عرض کلی wrapper */
+    position: relative; 
+    display: inline-block; 
+    width: 100%;
     margin: 23px 20px;
     color: white;
   }
@@ -146,163 +146,155 @@ footer {
     border-bottom: 1px solid #ccc;
     padding: 10px;
     font-size: 12px;
-    width: 100%; /* کادر ورودی 100% عرض wrapper را بگیرد */
-    box-sizing: border-box; /* Padding و Border را در عرض محاسبه کند */
-    padding-right: 40px; /* فضایی برای آیکون در سمت راست ایجاد کند */
-    direction: ltr; /* اطمینان از چپ به راست بودن برای متن انگلیسی */
+    width: 100%; 
+    box-sizing: border-box; 
+    padding-right: 40px;
+    direction: ltr; 
     text-align: left;
     background-color: transparent;
     height: 10px;
   }
   
-  /* استایل برای placeholder */
+
   .email-input-wrapper input::placeholder {
     color: #aaa;
   }
   
-  /* استایل برای آیکون */
+  
   .my-icon {
-    position: absolute; /* موقعیت‌دهی مطلق نسبت به wrapper */
-    right: 20px; /* فاصله آیکون از سمت راست wrapper */
-    /* قرار دادن آیکون در وسط ارتفاع */
-    transform: translateY(-50%); /* تنظیم دقیق موقعیت عمودی */
-    width: 40px; /* عرض آیکون (قابل تنظیم) */
-    height: 40px; /* ارتفاع آیکون (قابل تنظیم) */
-    /* اگر آیکون شما نیاز به رنگ خاصی دارد و SVG است، می‌توانید از فیلتر استفاده کنید: */
-    /* filter: invert(50%) sepia(100%) saturate(1000%) hue-rotate(180deg); */
+    position: absolute;
+    right: 20px;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px; 
    
   }
   .my-icon-svg {
-    position: absolute; /* قرار دادن آیکون به صورت مطلق */
-    right: 20px; /* فاصله از سمت راست */
-    /* قرار گرفتن در وسط عمودی */
-    transform: translateY(-50%); /* تنظیم دقیق موقعیت عمودی */
-    width: 30px; /* اندازه آیکون */
-    height: 40px; /* اندازه آیکون */
-    fill: white; /* رنگ آیکون را سفید می‌کند */
-    /* اگر آیکون شما از stroke استفاده می‌کند، به جای fill از stroke استفاده کنید */
-    /* stroke: white; */
-    /* stroke-width: 2; */
+    position: absolute; 
+    right: 20px; 
+    transform: translateY(-50%); 
+    width: 30px; 
+    height: 40px;
+    fill: white; 
     order: 1;
     stroke: white !important; 
     stroke-width: 1!important;
   }
 
-  /* استایل برای خط زیرین هنگام فوکوس */
+  
   .email-input-wrapper input:focus {
     border-bottom: 2px solid #007bff;
   }
   .checkbox-container {
-    display: flex; /* برای قرار دادن آیتم‌ها در کنار هم */
-    align-items: center; /* برای هم‌تراز کردن عمودی آیتم‌ها */
-    margin-bottom: 15px; /* ایجاد فاصله از پایین */
+    display: flex;
+    align-items: center; 
+    margin-bottom: 15px;
   }
   
   .checkbox-container input[type="checkbox"] {
-    margin-right: 10px; /* ایجاد فاصله بین چک‌باکس و متن */
-    order: 1; /* اولویت نمایش چک‌باکس (سمت چپ) */
+    margin-right: 10px;
+    order: 1; 
   }
   
   .checkbox-container label {
-    order: 2; /* اولویت نمایش متن (سمت راست) */
-    cursor: pointer; /* تغییر نشانگر موس هنگام رفتن روی متن */
+    order: 2; 
+    cursor: pointer; 
     font-size: 10px;
   }
 
   .button-container {
-    width: 100%; /* کانتینر دکمه تمام عرض صفحه را می‌گیرد */
+    width: 100%; 
     display: flex;
-    justify-content: center; /* دکمه را در وسط افقی قرار می‌دهد (اختیاری) */
-    padding: 20px 0; /* کمی فاصله از بالا و پایین */
+    justify-content: center;
+    padding: 20px 0; 
 }
 
 .subscribe-button {
-    width: 100%; /* عرض دکمه 100% */
-    max-width: 600px; /* می‌توانید یک حداکثر عرض تعیین کنید تا خیلی کشیده نشود */
-    padding: 15px 20px; /* فضای داخلی دکمه */
-    font-size: 11px; /* اندازه متن */
+    width: 100%; 
+    max-width: 600px;
+    padding: 15px 20px;
+    font-size: 11px;
     color: white;
     opacity: 40%;
-    background-color: transparent; /* بدون بک‌گراند */
-    border: 1px solid white; /* border نازک همرنگ متن */
-    cursor: pointer; /* تغییر نشانگر موس به اشاره‌گر */
-    transition: all 0.3s ease; /* انیمیشن نرم برای تغییرات */
-    box-sizing: border-box; /* برای اینکه padding و border در عرض 100% حساب شوند */
+    background-color: transparent; 
+    border: 1px solid white; 
+    cursor: pointer; 
+    transition: all 0.3s ease; 
+    box-sizing: border-box; 
 
 }
 
-/* افکت هنگام هاور کردن موس روی دکمه (اختیاری) */
+
 .subscribe-button:hover {
-    background-color: rgba(255, 255, 255, 0.1); /* بک‌گراند کمی تیره تر */
-    color: white; /* رنگ متن کمی روشن‌تر */
-    border-color: white; /* رنگ border سفید */
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-color: white;
 }
 
-/* برای اینکه دکمه در موبایل هم تمام عرض را بگیرد */
+
 @media (max-width: 600px) {
     .subscribe-button {
         width: 100%;
-        max-width: none; /* حداکثر عرض را برمی‌داریم */
-        border-radius: 0; /* لبه‌های گرد را برمی‌داریم */
+        max-width: none;
+        border-radius: 0; 
     }
     .button-container {
-        padding: 0; /* فاصله از بالا و پایین را هم حذف می‌کنیم */
-    }
+        padding: 0; 
 }
 .custom-container {
     width: 100%;
-    padding: 30px; /* فضای داخلی کانتینر */
-    /* بدون border */
-    box-sizing: border-box; /* padding در عرض 100% لحاظ شود */
+    padding: 30px;
+    
+    box-sizing: border-box; 
     background-color: #280114;
     
 }
 
-/* برای بخش متن‌های بالا */
+
 .top-section {
     display: flex;
-    flex-direction: column; /* متن‌ها زیر هم باشند */
-    gap: 15px; /* فاصله بین سطرهای متن */
+    flex-direction: column;  
+    gap: 15px;
 }
 
 .text-row {
-    display: flex; /* آیکون و متن در یک خط */
-    align-items: center; /* هم‌تراز کردن عمودی */
+    display: flex; 
+    align-items: center; 
 }
 
 .icon-svg.left-icon {
-    width: 28px; /* اندازه آیکون سمت چپ */
+    width: 28px;
     height: 28px;
-    margin-right: 12px; /* مارجین کم بین آیکون و متن */
-    fill: #FA58A6; /* رنگ آیکون */
-    flex-shrink: 0; /* جلوگیری از کوچک شدن آیکون */
+    margin-right: 12px; 
+    fill: #FA58A6; 
+    flex-shrink: 0;
 }
 
 .text-content {
-    color: white; /* رنگ متن */
-    font-size: 12px; /* اندازه متن */
-    line-height: 1.5; /* فاصله بین خطوط متن */
+    color: white; 
+    font-size: 12px; 
+    line-height: 1.5;
 }
 
-/* برای بخش آیکون‌های پایین */
+
 .bottom-section {
-    display: flex; /* آیکون‌ها کنار هم */
-    justify-content: center; /* وسط‌چین کردن آیکون‌ها */
+    display: flex;
+    justify-content: center; 
     align-items: center;
-    flex-wrap: wrap; /* اگر تعداد زیاد بود، به خط بعدی بروند */
-    gap: 25px; /* فاصله بین آیکون‌ها */
-    padding-top: 20px; /* کمی فاصله از بالای بخش */
+    flex-wrap: wrap; 
+    gap: 25px;
+    padding-top: 20px; 
 }
 
 .icon-svg.bottom-icon {
-    width: 30px; /* اندازه آیکون‌ها */
+    width: 30px; 
     height: 30px;
-    fill: #FA58A6; /* رنگ آیکون‌ها */
-    transition: transform 0.2s ease-in-out; /* انیمیشن کوچک برای هاور */
+    fill: #FA58A6;
+    transition: transform 0.2s ease-in-out; 
 }
 
 .icon-svg.bottom-icon:hover {
-    transform: translateY(-3px) scale(1.1); /* کمی افکت هاور */
+    transform: translateY(-3px) scale(1.1);
 }
 
 /* ریسپانسیو کردن */
@@ -322,8 +314,8 @@ footer {
     }
 
     .bottom-section {
-        gap: 20px; /* فاصله کمتر بین آیکون‌ها در صفحه کوچکتر */
-        justify-content: space-around; /* توزیع بهتر آیکون‌ها */
+        gap: 20px;
+        justify-content: space-around;
     }
 
     .icon-svg.bottom-icon {
@@ -353,7 +345,7 @@ footer {
 
     .bottom-section {
         gap: 15px;
-        justify-content: center; /* وسط‌چین کردن در صفحات خیلی کوچک */
+        justify-content: center;
     }
 
     .icon-svg.bottom-icon {
@@ -381,10 +373,10 @@ footer {
 }
 .footer-top-info {
     display: flex;
-    align-items: center; /* آیکون و متن در بخش بالا هم‌تراز شوند */
+    align-items: center;
     margin-bottom: 15px;
-    flex-wrap: wrap; /* در صورت نیاز، آیتم‌ها به خط بعدی بروند */
-    flex-direction: row; /* **تغییر کلیدی**: تنظیم چیدمان به صورت ردیفی */
+    flex-wrap: wrap;
+    flex-direction: row; 
 }
 
 
@@ -418,7 +410,7 @@ footer {
     text-decoration: underline;
 }
 
-/* Media query برای اطمینان از ریسپانسیو بودن */
+
 @media (max-width: 768px) {
     .footer-custom-container {
         flex-direction: column;

@@ -3,24 +3,24 @@ body {
     margin: 0;
     padding: 0;
     min-height: 100vh;
-    background: linear-gradient(to bottom right, #A10550, #510228); /* Your specified background gradient */
-    color: #333; /* Default text color */
-    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    background: linear-gradient(to bottom right, #A10550, #510228); 
+    color: #333;
+    box-sizing: border-box; 
 }
 
 .faq-container {
-    background-color: rgba(0, 0, 0, 0.7); /* Dark transparent background for the main container */
+    background-color: rgba(0, 0, 0, 0.7); 
     padding: 40px;
     border-radius: 15px;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
-    width: 90%; /* Responsive width */
-    max-width: 800px; /* Maximum width to prevent it from becoming too wide on large screens */
-    margin: 50px auto; /* Margin for vertical spacing and auto horizontal centering */
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
     box-sizing: border-box;
 }
 
 .faq-title {
-    color: #A10550; /* Your specified brand color */
+    color: #A10550;
     font-size: 2.3em;
     margin-bottom: 15px;
     text-align: center;
@@ -31,71 +31,71 @@ body {
     font-size: 1em;
     margin-bottom: 40px;
     line-height: 1.6;
-    color: #eee; /* Light gray for description text */
+    color: #eee;
     text-align: center;
 }
 
 .faq-item {
-    background-color: White; /* White background for each FAQ item */
+    background-color: White; 
     border-radius: 10px;
     margin-bottom: 15px;
-    overflow: hidden; /* Hide overflowing content */
+    overflow: hidden;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
 }
 
 .faq-question {
     display: flex;
-    justify-content: space-between; /* Space between question text and icon */
+    justify-content: space-between; 
     align-items: center;
     padding: 20px;
     cursor: pointer;
     font-size: 0.9em;
     font-weight: bold;
-    color: Black; /* Black color for question text */
-    border-bottom: 1px solid #eee; /* Light border at the bottom */
+    color: Black; 
+    border-bottom: 1px solid #eee; 
     transition: background-color 0.3s ease;
 }
 
 .faq-question:hover {
-    background-color: #f5f5f5; /* Light hover effect */
+    background-color: #f5f5f5;
 }
 
 .faq-question .question-text {
-    flex-grow: 1; /* Allows text to take up available space */
-    text-align: left; /* Align question text to the left */
+    flex-grow: 1;
+    text-align: left;
 }
 
 .faq-question .icon {
     font-size: 1.2em;
-    color: Black; /* Black color for the icon */
+    color: Black;
     transition: transform 0.3s ease;
 }
 
 .faq-item.active .icon {
-    transform: rotate(45deg); /* Rotate icon when active (from + to X) */
+    transform: rotate(45deg);
 }
 
 .faq-answer {
-    padding: 0 20px; /* Padding for the answer text */
-    max-height: 0; /* Initially hide the answer */
+    padding: 0 20px; 
+    max-height: 0; 
     overflow: hidden;
-    transition: max-height 0.3s ease-out, padding 0.3s ease-out; /* Smooth transition */
-    color: #555; /* Slightly darker gray for answer text */
+    transition: max-height 0.3s ease-out, padding 0.3s ease-out; 
+    color: #555;
     font-size: 0.95em;
     line-height: 1.6;
 }
 
 .faq-item.active .faq-answer {
-    max-height: 200px; /* Max height when active (adjust as needed) */
-    padding: 15px 20px 20px; /* Add padding when active */
+    max-height: 200px; 
+    padding: 15px 20px 20px; 
 }
 
-/* Responsive adjustments */
+
 @media (max-width: 768px) {
     .faq-container {
         padding: 30px;
-        width: 95%; /* Adjust width for smaller screens */
+        width: 95%; 
         margin: 30px auto;
     }
 

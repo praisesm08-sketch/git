@@ -3,19 +3,19 @@ body {
     margin: 0;
     padding: 20px;
     min-height: 100vh;
-    background: linear-gradient(to bottom right, #A10550 , #510228); /* Gradient Pink Background */
+    background: linear-gradient(to bottom right, #A10550 , #510228); 
     color: White;
     box-sizing: border-box;
 }
 
 .contact-container {
-    background-color: rgba(0, 0, 0, 0.7); /* Slightly transparent black for content background */
+    background-color: rgba(0, 0, 0, 0.7); 
     padding: 40px 20px;
     border-radius: 15px;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
     width: 90%;
     max-width: 600px;
-    text-align: center; /* Center align content */
+    text-align: center;
     margin: 50px auto;
     
 }
@@ -36,7 +36,7 @@ body {
 
 .contact-form .form-group {
     margin-bottom: 25px;
-    text-align: left; /* Align labels to the left */
+    text-align: left; 
 }
 
 .contact-form label {

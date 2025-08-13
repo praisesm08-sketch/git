@@ -1,29 +1,29 @@
-/* استایل‌های عمومی */
+
 body {
-    font-family: 'Arial', sans-serif; /* فونت پیش‌فرض، می‌توانید آن را تغییر دهید */
-    background-color: #f4f4f4; /* رنگ پس‌زمینه صفحه برای نمایش بهتر کارت */
+    font-family: 'Arial', sans-serif; 
+    background-color: #f4f4f4; 
     margin: 0;
-    padding: 20px; /* کمی فاصله از لبه‌های صفحه */
+    padding: 20px;
     box-sizing: border-box;
-    direction: ltr; /* **تغییر کلیدی**: جهت کلی متن از چپ به راست */
-    text-align: left; /* **تغییر کلیدی**: چیدمان پیش‌فرض متن به چپ */
-    /* برای مرکز کردن کارت بلاگ، از margin: auto روی خود کارت استفاده می‌کنیم */
+    direction: ltr; 
+    text-align: left;
+ 
 }
 
 /* کارت بلاگ */
 .blog-card {
-    background-color: #ffffff; /* رنگ پس‌زمینه خود کارت */
-    border: none; /* بدون حاشیه */
-    border-radius: 8px; /* گوشه‌های کمی گرد */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* سایه ملایم برای برجسته شدن */
-    overflow: hidden; /* اطمینان از اینکه محتوا از مرزهای کارت بیرون نزند */
-    width: 100%; /* عرض کامل در دستگاه‌های کوچک */
-    max-width: 700px; /* حداکثر عرض کارت در دستگاه‌های بزرگتر */
+    background-color: #ffffff;
+    border: none; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+    width: 100%; 
+    max-width: 700px; 
     display: flex;
-    flex-direction: column; /* چیدمان محتوا به صورت ستونی */
+    flex-direction: column;
     box-sizing: border-box;
-    margin: 20px auto; /* **تغییر کلیدی**: مرکز کردن کارت بلاگ و اضافه کردن فاصله از بالا و پایین */
-    text-align: left; /* **تغییر کلیدی**: چیدمان اصلی متن در کارت به چپ */
+    margin: 20px auto;
+    text-align: left;
 }
 
 /* کانتینر تصویر */
@@ -32,82 +32,81 @@ body {
     margin: 0;
     padding: 0;
     display: flex;
-    justify-content: flex-start; /* **تغییر کلیدی**: تصویر از سمت چپ شروع شود */
+    justify-content: flex-start; 
     align-items: center;
-    overflow: hidden; /* اطمینان از اینکه تصویر از مرزهای کانتینر بیرون نزند */
+    overflow: hidden;
 }
 
 /* تصویر بلاگ */
 .blog-card-image {
-    width: 100%; /* تصویر عرض کامل کانتینر را بگیرد */
-    height: auto; /* ارتفاع خودکار برای حفظ نسبت تصویر */
-    display: block; /* حذف فضای خالی زیر تصویر */
-    object-fit: cover; /* تصویر به خوبی در کانتینر جا شود */
-    border-radius: 8px 8px 0 0; /* فقط گوشه‌های بالا گرد باشند */
+    width: 100%; 
+    height: auto; 
+    display: block; 
+    object-fit: cover;
+    border-radius: 8px 8px 0 0; 
 }
 
-/* بخش محتوای متنی */
+
 .blog-card-content {
-    padding: 25px 30px; /* فاصله داخلی برای متن */
+    padding: 25px 30px;
     width: 100%;
     box-sizing: border-box;
-    text-align: left; /* **تغییر کلیدی**: چیدمان متن محتوا به چپ */
-    direction: ltr; /* اطمینان از چپ‌چین بودن متن */
+    text-align: left; 
+    direction: ltr; 
 }
 
 /* عنوان بلاگ */
 .blog-card-title {
-    font-size: 2.2em; /* اندازه فونت بزرگتر */
-    font-weight: bold; /* ضخامت فونت بولد */
-    color: #000000; /* رنگ مشکی */
-    margin-top: 0; /* حذف مارجین بالا */
-    margin-bottom: 15px; /* فاصله زیر عنوان */
-    line-height: 1.3; /* تنظیم ارتفاع خط برای خوانایی بهتر */
-    text-align: left; /* **تغییر کلیدی**: عنوان به چپ تراز شود */
-    direction: ltr; /* اطمینان از چپ‌چین بودن عنوان */
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #000000; 
+    margin-top: 0; 
+    margin-bottom: 15px; 
+    line-height: 1.3;
+    text-align: left; 
+    direction: ltr;
 }
 
-/* اطلاعات پست (نویسنده، تاریخ، دسته بندی) */
+
 .blog-card-meta {
-    font-size: 0.9em; /* اندازه فونت کوچکتر برای اطلاعات */
-    color: #606060; /* رنگ خاکستری */
-    margin-bottom: 20px; /* فاصله زیر بخش اطلاعات */
+    font-size: 0.9em;
+    color: #606060; 
+    margin-bottom: 20px;
     display: flex;
-    align-items: center; /* آیتم‌ها در یک خط و هم‌تراز */
-    flex-wrap: wrap; /* در صورت کمبود فضا، آیتم‌ها به خط بعدی بروند */
-    justify-content: flex-start; /* **تغییر کلیدی**: شروع از سمت چپ */
-    text-align: left; /* **تغییر کلیدی**: متن اطلاعات به چپ تراز شود */
-    direction: ltr; /* اطمینان از چپ‌چین بودن اطلاعات */
-}
+    align-items: center;
+    flex-wrap: wrap; 
+    justify-content: flex-start;
+    text-align: left; 
+    direction: ltr; 
 
-/* هر آیتم اطلاعات */
+
 .meta-item {
-    margin-left: 0; /* مارجین چپ را حذف می‌کنیم */
-    margin-right: 10px; /* **تغییر کلیدی**: مارجین سمت راست برای فاصله گذاری */
-    white-space: nowrap; /* جلوگیری از شکستن متن آیتم */
+    margin-left: 0;
+    margin-right: 10px;
+    white-space: nowrap;
 }
 
-/* جدا کننده عمودی */
+
 .meta-separator {
-    margin: 0 8px; /* این فاصله برای جداکننده مناسب است */
-    color: #ccc; /* رنگ ملایم‌تر برای جداکننده */
-    font-weight: normal; /* ضخامت معمولی */
-    white-space: nowrap; /* جلوگیری از شکستن جداکننده */
+    margin: 0 8px;
+    color: #ccc; 
+    font-weight: normal;
+    white-space: nowrap; 
 }
 
-/* متن اصلی مقاله */
+
 .blog-card-excerpt {
-    font-size: 1.1em; /* اندازه فونت بزرگتر نسبت به اطلاعات */
-    font-weight: normal; /* ضخامت فونت معمولی (نه بولد) */
-    color: #333333; /* رنگ مشکی کمی ملایم‌تر */
-    line-height: 1.7; /* ارتفاع خط بیشتر برای خوانایی */
-    margin-bottom: 0; /* حذف مارجین پایین */
-    text-align: left; /* **تغییر کلیدی**: متن اصلی به چپ تراز شود */
-    direction: ltr; /* اطمینان از چپ‌چین بودن متن */
+    font-size: 1.1em; 
+    font-weight: normal;
+    color: #333333;
+    line-height: 1.7;
+    margin-bottom: 0; 
+    text-align: left;
+    direction: ltr;
 }
 
-/* ریسپانسیو کردن */
+
 @media (max-width: 600px) {
     .blog-card-content {
-        padding: 20px 20px; /* کاهش padding در صفحات کوچکتر */
+        padding: 20px 20px; 
     }

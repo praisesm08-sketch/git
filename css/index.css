@@ -1,0 +1,13 @@
+.content {
+    margin-top: 120px; 
+    height: calc(100vh - 120px); 
+    background-image: url('/index.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-attachment: fixed;
+    background-position: center;
+    
+}

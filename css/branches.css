@@ -7,19 +7,19 @@ body {
     min-height: 100vh;
     background-color: #f4f4f4;
     margin: 0;
-    padding: 20px; /* اضافه کردن کمی padding برای نمایش بهتر در دستگاه‌های کوچک */
+    padding: 20px; 
 }
 
 .custom-box {
     width: 100%;
-    max-width: 600px; /* حداکثر عرض کادر */
-    background-color: #ffffff; /* پس‌زمینه سفید */
-    border: 1px solid #ddd; /* لبه خاکستری روشن */
-    border-radius: 8px; /* گوشه‌های گرد */
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* سایه ملایم */
-    overflow: hidden; /* برای اطمینان از اینکه محتویات از کادر بیرون نزنند */
+    max-width: 600px; 
+    background-color: #ffffff; 
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+    overflow: hidden; 
     display: flex;
-    flex-direction: column; /* چیدمان عمودی محتوا */
+    flex-direction: column;
     justify-content: center;
     justify-items: center;
 }
@@ -27,96 +27,96 @@ body {
 /* هدر کادر */
 .box-header {
     display: flex;
-    align-items: center; /* تراز عمودی عناصر هدر */
+    align-items: center; 
     padding: 20px;
-    border-bottom: 1px solid #eee; /* خط جداکننده پایین هدر */
-    background-color: #f9f9f9; /* پس‌زمینه کمی متفاوت برای هدر */
+    border-bottom: 1px solid #eee;
+    background-color: #f9f9f9; 
 }
 
 .custom-icon {
-    font-size: 24px; /* اندازه آیکون */
-    color: #007bff; /* رنگ آیکون */
-    margin-right: 15px; /* فاصله بین آیکون و عنوان */
+    font-size: 24px; 
+    color: #007bff;
+    margin-right: 15px;
 }
 
 .box-title {
-    font-size: 16px; /* اندازه فونت عنوان */
-    color: #333; /* رنگ مشکی */
-    margin: 0; /* حذف حاشیه پیش‌فرض */
-    font-weight: 700; /* ضخامت فونت */
+    font-size: 16px; 
+    color: #333; 
+    margin: 0;
+    font-weight: 700;
     display: inline-block;
 }
 
 .box-subtitle {
-    font-size: 14px; /* اندازه فونت متن کوچکتر */
-    color: #606060; /* رنگ خاکستری */
-    margin-left: auto; /* راندن متن کوچکتر به سمت راست */
-    margin-right: 10px; /* کمی فاصله از سمت راست */
+    font-size: 14px;
+    color: #606060; 
+    margin-left: auto; 
+    margin-right: 10px;
 }
 
-/* محتوای اصلی کادر */
+
 .box-content {
     padding: 20px;
     display: flex;
     flex-direction: column;
-    gap: 15px; /* فاصله بین سطرهای محتوا */
+    gap: 15px;
 }
 
 .content-row {
     display: flex;
-    align-items: flex-start; /* تراز عمودی عناصر در هر سطر */
-    text-align: left; /* اطمینان از چپ چین بودن متن */
-    color: #333; /* رنگ اصلی متن */
+    align-items: flex-start;
+    text-align: left;
+    color: #333; 
 }
 
 .icon-left {
-    font-size: 17px; /* اندازه آیکون‌ها */
-    color: #555; /* رنگ آیکون‌ها */
-    margin-right: 12px; /* فاصله بین آیکون و متن */
-    flex-shrink: 0; /* جلوگیری از کوچک شدن آیکون */
+    font-size: 17px;
+    color: #555; 
+    margin-right: 12px; 
+    flex-shrink: 0; 
 }
 
 .text-left {
-    font-size: 14px; /* اندازه فونت متن */
-    margin: 0; /* حذف حاشیه پیش‌فرض */
-    color: #333; /* رنگ متن */
-    flex-grow: 1; /* اجازه می‌دهد متن فضای باقی‌مانده را بگیرد */
+    font-size: 14px;
+    margin: 0; 
+    color: #333;
+    flex-grow: 1;
 }
 
-/* فوتر کادر (دکمه) */
+
 .box-footer {
     padding: 20px;
-    border-top: 1px solid #eee; /* خط جداکننده بالای فوتر */
-    background-color: #f9f9f9; /* پس‌زمینه کمی متفاوت برای فوتر */
-    text-align: center; /* برای تراز کردن دکمه در مرکز */
+    border-top: 1px solid #eee; 
+    background-color: #f9f9f9; 
+    text-align: center; 
 }
 
 .details-button {
-    width: 100%; /* عرض کامل */
-    padding: 12px 20px; /* padding داخل دکمه */
-    background-color: transparent; /* بدون بک‌گراند */
-    border: 1.5px solid #000; /* حاشیه مشکی کم ضخامت */
-    color: #000; /* رنگ متن دکمه */
-    font-size: 13px;/* اندازه فونت */
-    cursor: pointer; /* تغییر نشانگر موس */
-    transition: all 0.3s ease; /* انیمیشن نرم برای تغییرات */
-     /* کمی ضخامت بیشتر برای متن دکمه */
+    width: 100%; 
+    padding: 12px 20px; 
+    background-color: transparent; 
+    border: 1.5px solid #000; 
+    color: #000; 
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+    
 }
 
 .details-button:hover {
-    background-color: #f0f0f0; /* تغییر رنگ پس‌زمینه هنگام هاور */
-    border-color: #333; /* تغییر رنگ حاشیه هنگام هاور */
-    color: #333; /* تغییر رنگ متن هنگام هاور */
+    background-color: #f0f0f0; 
+    border-color: #333;
+    color: #333;
 }
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
     .custom-box {
-        max-width: 95%; /* استفاده از عرض بیشتر در دستگاه‌های کوچکتر */
+        max-width: 95%;
     }
 
     .box-header {
-        flex-wrap: wrap; /* اجازه می‌دهد عناصر هدر در صورت کمبود فضا، به سطر بعدی بروند */
+        flex-wrap: wrap; 
         justify-content: center; /* مرکز کردن عناصر در هدر */
     }
 
@@ -127,32 +127,32 @@ body {
 
     .box-title {
         width: 100%;
-        text-align: center; /* مرکز کردن عنوان */
+        text-align: center; 
         margin-bottom: 5px;
     }
 
     .box-subtitle {
         width: 100%;
-        text-align: center; /* مرکز کردن متن کوچکتر */
+        text-align: center;
         margin-left: 0;
         margin-right: 0;
     }
 
     .content-row {
-        align-items: center; /* تراز عمودی در مرکز برای سطرها */
+        align-items: center;
     }
 
     .icon-left {
-        font-size: 16px; /* کمی کوچکتر کردن آیکون‌ها */
+        font-size: 16px; 
         margin-right: 10px;
     }
 
     .text-left {
-        font-size: 15px; /* کمی کوچکتر کردن متن */
+        font-size: 15px; 
     }
 
     .details-button {
-        font-size: 15px; /* کمی کوچکتر کردن فونت دکمه */
+        font-size: 15px; 
     }
 }
 
@@ -178,7 +178,7 @@ body {
     }
 
     .content-row {
-        flex-direction: column; /* قرار دادن آیکون و متن در ستون‌های جداگانه */
+        flex-direction: column;
         align-items: center; /* مرکز کردن عناصر */
         text-align: center; /* وسط چین کردن متن */
     }

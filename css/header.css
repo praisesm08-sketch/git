@@ -25,7 +25,7 @@ header {
 
 /* استایل نیمه چپ هدر */
 .left-header {
-    display: flex; /* استفاده از فلکس برای چیدمان */
+    display: flex; 
     align-items: center; /* تراز عمودی وسط */
     overflow: hidden; 
 }
@@ -62,7 +62,7 @@ header {
 }
 /* استایل آیکون داخل کادرها */
 .box-icon {
-    margin-left: auto; /* تراز به سمت راست کادر */
+    margin-left: auto; 
     background-color: transparent; /* بدون پس‌زمینه */
     margin-right: 10px;
 }

@@ -80,44 +80,37 @@
 
 
 <script>
-    // وقتی روی دکمه سرچ کلیک شد، کادر ظاهر میشه
+   
     document.querySelector('.search').addEventListener('click', function() {
       const searchBox = document.getElementById('searchBox'); // آیدی درست است
       if (searchBox.style.display === 'none' || searchBox.style.display === '') { // چک کردن حالت خالی هم اضافه شد
         searchBox.style.display = 'block';
-        // ممکن است بخواهید فوکوس را روی input بگذارید
+    
         document.getElementById('searchbox').focus();
       } else {
         searchBox.style.display = 'none';
       }
     });
 
-    // وقتی روی دکمه جستجو کلیک شد
-    // توجه: آیدی دکمه جستجو 'searchBtn' است، و آیدی input 'searchbox'
+  
     document.getElementById('searchBtn').addEventListener('click', function() {
-      // const query = document.getElementById('searchInput').value.trim(); // <-- این خط اشتباه بود
-      const query = document.getElementById('searchbox').value.trim(); // <-- اصلاح شده به searchbox
       
+      const query = document.getElementById('searchbox').value.trim(); 
       if (query !== '') {
-        // اینجا کد جستجو رو می‌نویسی
-        // فرض کن می‌خوای توی سایت خودت جستجو کنی (site:beautya.org)
-        // اگر می‌خوای در گوگل کلی جستجو کنی، آن قسمت را حذف کن
-        const websiteDomain = 'beautya.org'; // دامنه سایت خودتان را اینجا قرار دهید
+       
         const searchUrl = `https://www.google.com/search?q=${encodeURIComponent(query)}+site:${websiteDomain}`;
         
-        // const searchUrl = `https://www.google.com/search?q=${encodeURIComponent(query)}`; // اگر می‌خواهید در کل گوگل جستجو کند
-
+        
         window.open(searchUrl, '_blank');
       } else {
         alert('لطفاً نام محصول را وارد کنید.');
       }
     });
 
-    // اگر خواستید با زدن Enter در input هم جستجو انجام بشه:
     document.getElementById('searchbox').addEventListener('keypress', function(event) {
         if (event.key === 'Enter') {
-            event.preventDefault(); // جلوگیری از رفتار پیش‌فرض (مثلاً ارسال فرم)
-            document.getElementById('searchBtn').click(); // شبیه‌سازی کلیک روی دکمه جستجو
+            event.preventDefault();
+            document.getElementById('searchBtn').click();
         }
     });
 </script>
